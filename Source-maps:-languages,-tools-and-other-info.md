@@ -1,0 +1,44 @@
+Source maps are awesome so I put a wiki together to collect info about all the tools, sites, languages and articles that talking about or using them.
+
+## Languages that compile to javascript and support source map generation
+* [JSX](https://github.com/jsx/JSX/) - a faster, safer, easier alternative to JavaScript 
+* [GWT](http://code.google.com/p/google-web-toolkit/wiki/SourceMaps) - Google Web Toolkit
+* [Traceur](http://code.google.com/p/traceur-compiler/) - Traceur is a JavaScript.Next ➡ JavaScript compiler that allows you to use features from the future today.
+* [TypeScript](http://www.typescriptlang.org/) - TypeScript is a language for application-scale JavaScript development. TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. Any browser. Any host. Any OS. Open Source. 
+* [CoffeeScript](https://github.com/michaelficarra/CoffeeScriptRedux) (via the Redux compiler) - The redux compiler does [create sourcemaps](http://ryanflorence.com/2012/coffeescript-source-maps/), is [not production ready](https://github.com/jashkenas/coffee-script/issues/558#issuecomment-9905021), but is progressing quickly. Meanwhile there is a fork of original compiler [working on sourcemap generation](https://github.com/jashkenas/coffee-script/issues/2256#issuecomment-10770033).
+* [Haxe](http://haxe.org/) / [HaxeJS](http://www.haxejs.org/) - The well known multiplateform open-source programming language. Compiling with the -debug flag will create a .map alongside the .js file
+
+## Tool that generate source maps
+* [Closure Compiler](https://developers.google.com/closure/compiler/) - The Closure Compiler is a tool for making JavaScript download and run faster.
+* [Ender](https://github.com/ender-js/Ender/issues/127) - the no-library library: open module JavaScript framework
+* [Faye](http://faye.jcoglan.com/) - Faye is a publish-subscribe messaging system based on the Bayeux protocol.
+* [Packr](https://github.com/jcoglan/packr) - Ruby version of Dean Edwards' Packer
+* [Ruby Source map gem](https://github.com/ConradIrwin/ruby-source_map) - Ruby library for interacting with the awesome javascript SourceMaps.
+* [Mozilla source-map](https://github.com/mozilla/source-map/) - Mozilla node lib to read and generate source maps
+* [UglifyJS2](https://github.com/mishoo/UglifyJS2) - JavaScript parser / mangler / compressor / beautifier toolkit
+* [JSMin](https://github.com/twolfson/node-jsmin-sourcemap) - A fork of JSMin to add sourcemap support (and it's companion [grunt plugin](https://github.com/twolfson/grunt-jsmin-sourcemap))
+* [esmangle](https://github.com/Constellation/esmangle/issues/11) - js minifier / mangler
+* [AjaxMin](http://ajaxmin.codeplex.com/) - JS/CSS minifier for .NET
+
+## Tools that consume source maps
+* Chrome DevTools
+* WebStorm
+
+## Libraries with source maps
+* [jQuery 1.9](http://code.jquery.com/jquery-1.9.0.min.js) if loaded through their CDN has a source map.
+
+## Sites with source maps enabled
+* [font dragr](http://dev.fontdragr.com/) - Drag and drop font testing
+* [HTML5Please](http://html5please.com/)
+
+## Articles about source maps
+* [HTML5 Rocks - Introduction to JavaScript Source Maps](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/)
+* [The Breakpoint Ep 3: The Sourcemap Spectacular with Paul Irish and Addy Osmani](http://www.youtube.com/watch?feature=player_detailpage&v=HijZNR6kc9A#t=11s) - shows CoffeeScript ➡ UglifyJS ➡ min.js and back again.
+* [Source map support added to Packr and Jake](http://blog.jcoglan.com/2012/05/23/source-map-support-added-to-packr-and-jake/)
+* [Using Source Maps with TypeScript](http://www.aaron-powell.com/web/typescript-source-maps)
+* [CoffeeScript Source Maps](http://ryanflorence.com/2012/coffeescript-source-maps/)
+* [Source Maps 101](http://net.tutsplus.com/tutorials/tools-and-tips/source-maps-101/)
+* [Dynamic Source Maps](http://fitzgeraldnick.com/weblog/46/)
+
+## Source maps for CSS
+* [The Breakpoint on _real_ CSS sourcemaps](http://www.youtube.com/watch?feature=player_detailpage&v=HijZNR6kc9A#t=470s) - Sass [landed v3 sourcemap generation](https://github.com/nex3/sass/pull/569) which will debut soon (along with Chrome DevTools UI support)
