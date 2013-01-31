@@ -23,6 +23,7 @@ Source maps are awesome so I put a wiki together to collect info about all the t
 ## Tools that consume source maps
 * Chrome DevTools
 * WebStorm
+* [Sourcemap visualisation tool](http://sourcemapper.qfox.nl/)
 
 ## Libraries with source maps
 * [jQuery 1.9](http://code.jquery.com/jquery-1.9.0.min.js) if loaded through their CDN has a source map.
