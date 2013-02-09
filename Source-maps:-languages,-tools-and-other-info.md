@@ -19,12 +19,12 @@ Source maps are awesome so I put a wiki together to collect info about all the t
 * [JSMin](https://github.com/twolfson/node-jsmin-sourcemap) - A fork of JSMin to add sourcemap support (and it's companion [grunt plugin](https://github.com/twolfson/grunt-jsmin-sourcemap))
 * [esmangle](https://github.com/Constellation/esmangle/issues/11) - js minifier / mangler
 * [AjaxMin](http://ajaxmin.codeplex.com/) - JS/CSS minifier for .NET
-* [node-sourcemap-support](https://github.com/evanw/node-source-map-support) - Adds source map support to node.js (for stack traces)
 
 ## Tools that consume source maps
 * Chrome DevTools
 * WebStorm
 * [Sourcemap visualisation tool](http://sourcemapper.qfox.nl/)
+* [node-sourcemap-support](https://github.com/evanw/node-source-map-support) - Adds source map support to node.js (for stack traces)
 
 ## Libraries with source maps
 * [jQuery 1.9](http://code.jquery.com/jquery-1.9.0.min.js) if loaded through their CDN has a source map.
