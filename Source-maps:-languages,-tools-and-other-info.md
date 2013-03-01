@@ -1,4 +1,4 @@
-Source maps are awesome so I put a wiki together to collect info about all the tools, sites, languages and articles that are talking about or using them.
+[Source maps](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) are awesome so I put a wiki together to collect info about all the tools, sites, languages and articles that are talking about or using them. You can also discuss the spec itself on the [mailing list](http://fitzgeraldnick.com/weblog/47/).
 
 ## Languages that compile to javascript and support source map generation
 * [JSX](https://github.com/jsx/JSX/) - a faster, safer, easier alternative to JavaScript 
