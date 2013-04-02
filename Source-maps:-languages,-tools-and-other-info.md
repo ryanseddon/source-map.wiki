@@ -21,6 +21,7 @@
 * [JSMin](https://github.com/twolfson/node-jsmin-sourcemap) - A fork of JSMin to add sourcemap support (and it's companion [grunt plugin](https://github.com/twolfson/grunt-jsmin-sourcemap))
 * [esmangle](https://github.com/Constellation/esmangle/issues/11) - js minifier / mangler
 * [AjaxMin](http://ajaxmin.codeplex.com/) - JS/CSS minifier for .NET
+* [browserify](https://github.com/substack/node-browserify) - Use a node-style `require()` to organize your browser code and load modules installed by npm.
 
 ## Tools that consume source maps
 * Chrome DevTools
@@ -43,6 +44,7 @@
 * [CoffeeScript Source Maps](http://ryanflorence.com/2012/coffeescript-source-maps/)
 * [Source Maps 101](http://net.tutsplus.com/tutorials/tools-and-tips/source-maps-101/)
 * [Dynamic Source Maps](http://fitzgeraldnick.com/weblog/46/)
+* [Source maps in browserify](http://thlorenz.com/blog/browserify-sourcemaps)
 
 ## Source maps for CSS
 * [The Breakpoint on _real_ CSS sourcemaps](http://www.youtube.com/watch?feature=player_detailpage&v=HijZNR6kc9A#t=470s) - Sass [landed v3 sourcemap generation](https://github.com/nex3/sass/pull/569) which will debut soon (along with Chrome DevTools UI support)
