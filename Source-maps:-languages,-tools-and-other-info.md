@@ -26,6 +26,7 @@
 ## Tools that consume source maps
 * Chrome DevTools
 * WebStorm
+* [SourceMap Validator](http://sourcemap-validator.herokuapp.com/)
 * [Sourcemap visualisation tool](http://sourcemapper.qfox.nl/)
 * [node-sourcemap-support](https://github.com/evanw/node-source-map-support) - Adds source map support to node.js (for stack traces)
 
