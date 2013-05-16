@@ -46,6 +46,7 @@
 * [CoffeeScript Source Maps](http://ryanflorence.com/2012/coffeescript-source-maps/)
 * [Source Maps 101](http://net.tutsplus.com/tutorials/tools-and-tips/source-maps-101/)
 * [Dynamic Source Maps](http://fitzgeraldnick.com/weblog/46/)
+* [Example of Dynamic Source Maps](http://kybernetikos.github.io/jsSandbox/srcmaps/dynamic.html)
 * [Source maps in browserify](http://thlorenz.com/blog/browserify-sourcemaps)
 
 ## Source maps for CSS
