@@ -44,6 +44,7 @@
 * [Source map support added to Packr and Jake](http://blog.jcoglan.com/2012/05/23/source-map-support-added-to-packr-and-jake/)
 * [Using Source Maps with TypeScript](http://www.aaron-powell.com/web/typescript-source-maps)
 * [CoffeeScript Source Maps](http://ryanflorence.com/2012/coffeescript-source-maps/)
+* [7-minute Guide to Source Maps With CoffeeScript and Uglify.js](http://tarantsov.com/WorkflowThu/source-maps-with-coffeescript-and-uglify-js/)
 * [Source Maps 101](http://net.tutsplus.com/tutorials/tools-and-tips/source-maps-101/)
 * [Dynamic Source Maps](http://fitzgeraldnick.com/weblog/46/)
 * [Example of Dynamic Source Maps](http://kybernetikos.github.io/jsSandbox/srcmaps/dynamic.html)
