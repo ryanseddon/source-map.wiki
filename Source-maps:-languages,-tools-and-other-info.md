@@ -49,6 +49,7 @@
 * [Dynamic Source Maps](http://fitzgeraldnick.com/weblog/46/)
 * [Example of Dynamic Source Maps](http://kybernetikos.github.io/jsSandbox/srcmaps/dynamic.html)
 * [Source maps in browserify](http://thlorenz.com/blog/browserify-sourcemaps)
+* [All you need to know about jQuery Source Maps](http://jquerybyexample.blogspot.com/2013/01/all-you-need-to-know-about-jquery-source-maps.html) - Brief tutorial for viewing in Chrome
 
 ## Source maps for CSS
 * [The Breakpoint on _real_ CSS sourcemaps](http://www.youtube.com/watch?feature=player_detailpage&v=HijZNR6kc9A#t=470s) - Sass [landed v3 sourcemap generation](https://github.com/nex3/sass/pull/569) which will debut soon (along with Chrome DevTools UI support)
