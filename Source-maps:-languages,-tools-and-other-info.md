@@ -26,6 +26,7 @@
 
 ## Tools that consume source maps
 * Chrome DevTools
+* Firefox DevTools
 * WebStorm
 * [SourceMap Validator](http://sourcemap-validator.herokuapp.com/)
 * [Sourcemap visualisation tool](http://sourcemapper.qfox.nl/)
