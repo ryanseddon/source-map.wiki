@@ -56,4 +56,22 @@
 * [Compiling to JavaScript, and Debugging with Source Maps](https://hacks.mozilla.org/2013/05/compiling-to-javascript-and-debugging-with-source-maps/) - How to write a compiler targeting JS and have it support source maps.
 
 ## Source maps for CSS
+* [DevTools: Working with CSS Preprocessors](https://developer.chrome.com/devtools/docs/css-preprocessors) - full documentation and setup for using CSS sourcemaps.
 * [The Breakpoint on _real_ CSS sourcemaps](http://www.youtube.com/watch?feature=player_detailpage&v=HijZNR6kc9A#t=470s) - Sass [landed v3 sourcemap generation](https://github.com/nex3/sass/pull/569) which will debut soon (along with Chrome DevTools UI support)
+
+### CSS sourcemap support ([source](https://developer.chrome.com/devtools/docs/css-preprocessors#toc-css-preprocessor-support)):
+
+-   **Sass**: As described above, this is supported in Sass 3.3.
+-   **Compass**: The `--sourcemap` flag was [implemented in Compass 1.0][]. Alternatively you can add `sourcemap: true` to your config.rb file. [Demo repo here][]. Development notes are in [issue 1108][].
+-   **Less**: Implemented in 1.5.0. See [issue \#1050][] for details and usage patterns.
+-   **Autoprefixer**: Implemented in 1.0. [Autoprefixer docs][] explain how to use it, along with absorbing an input sourcemap (from another preprocessor).
+-   **Libsass**: [Implemented][].
+-   **Stylus**: Implemented. See the latest in [issue \#1655][].
+
+  [implemented in Compass 1.0]: http://compass-style.org/blog/2014/08/15/omg-compass-1-0/
+  [Demo repo here]: https://github.com/grayghostvisuals/sourcemaps
+  [issue 1108]: https://github.com/Compass/compass/issues/1108#issuecomment-52432075
+  [issue \#1050]: https://github.com/less/less.js/issues/1050#issuecomment-25566463
+  [Autoprefixer docs]: https://github.com/ai/autoprefixer#source-map
+  [Implemented]: https://github.com/hcatlin/libsass/commit/366bc110c39c26c9267a1cc06e578beb94cd93ef
+  [issue \#1655]: https://github.com/LearnBoost/stylus/pull/1655#issuecomment-52826158
