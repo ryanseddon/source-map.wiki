@@ -8,6 +8,7 @@
 * [CoffeeScript](http://coffeescript.org/) - CoffeeScript supports source maps as of version 1.6.
 * [CoffeeScript Redux](https://github.com/michaelficarra/CoffeeScriptRedux) - The redux compiler does [create sourcemaps](http://ryanflorence.com/2012/coffeescript-source-maps/), is [not production ready](https://github.com/jashkenas/coffee-script/issues/558#issuecomment-9905021), but is progressing quickly.
 * [Haxe](http://haxe.org/) / [HaxeJS](http://www.haxejs.org/) - The well known multiplateform open-source programming language. Compiling with the -debug flag will create a .map alongside the .js file
+* [Opal](http://opalrb.org) - a Ruby to JavaScript compiler
 * [Scala.js](https://github.com/lampepfl/scala-js) - a Scala to JavaScript compiler
 * [WebSharper](http://websharper.com) - WebSharper provides robust functional web abstractions and an F# to JavaScript compiler, and supports the [generation of source maps](http://websharper.com/blog-entry/4146) as of WebSharper 3 alpha.
 
