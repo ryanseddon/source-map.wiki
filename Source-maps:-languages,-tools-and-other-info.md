@@ -7,6 +7,7 @@
 * [TypeScript](http://www.typescriptlang.org/) - TypeScript is a language for application-scale JavaScript development. TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. Any browser. Any host. Any OS. Open Source.
 * [CoffeeScript](http://coffeescript.org/) - CoffeeScript supports source maps as of version 1.6.
 * [CoffeeScript Redux](https://github.com/michaelficarra/CoffeeScriptRedux) - The redux compiler does [create sourcemaps](http://ryanflorence.com/2012/coffeescript-source-maps/), is [not production ready](https://github.com/jashkenas/coffee-script/issues/558#issuecomment-9905021), but is progressing quickly.
+* [LiveScript](http://livescript.net/) - LiveScript supports source maps as of version 1.4.0
 * [Dart](http://dartlang.org/) - JavaScript alternative from Google
 * [Haxe](http://haxe.org/) / [HaxeJS](http://www.haxejs.org/) - The well known multiplateform open-source programming language. Compiling with the -debug flag will create a .map alongside the .js file
 * [Opal](http://opalrb.org) - a Ruby to JavaScript compiler
