@@ -27,6 +27,7 @@ Tool that generate source maps
 * [esmangle](https://github.com/Constellation/esmangle/issues/11) - js minifier / mangler
 * [AjaxMin](http://ajaxmin.codeplex.com/) - JS/CSS minifier for .NET
 * [browserify](https://github.com/substack/node-browserify) - Use a node-style `require()` to organize your browser code and load modules installed by npm.
+* [webpack](https://webpack.github.io/) - similar to browserify
 * [multi-stage-sourcemap](https://github.com/azu/multi-stage-sourcemap "azu/multi-stage-sourcemap") - helper module for multi-level source maps
 
 ## Tools that consume source maps
