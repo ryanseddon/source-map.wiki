@@ -14,7 +14,7 @@
 * [Scala.js](https://github.com/lampepfl/scala-js) - a Scala to JavaScript compiler
 * [WebSharper](http://websharper.com) - WebSharper provides robust functional web abstractions and an F# to JavaScript compiler, and supports the [generation of source maps](http://websharper.com/blog-entry/4146) as of WebSharper 3 alpha.
 
-Tool that generate source maps
+### Tools that generate source maps
 * [Closure Compiler](https://developers.google.com/closure/compiler/) - The Closure Compiler is a tool for making JavaScript download and run faster.
 * [Importer](https://github.com/devongovett/importer) - Adds an `#import` statement to JavaScript-based languages.  Generates a combined source map from all input files.
 * [Ender](https://github.com/ender-js/Ender/issues/127) - the no-library library: open module JavaScript framework
