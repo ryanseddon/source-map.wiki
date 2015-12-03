@@ -2,7 +2,7 @@
 
 ## Languages that compile to javascript and support source map generation
 * [JSX](https://github.com/jsx/JSX/) - a faster, safer, easier alternative to JavaScript 
-* [GWT](http://code.google.com/p/google-web-toolkit/wiki/SourceMaps) - Google Web Toolkit
+* [GWT](http://www.gwtproject.org/) - GWT (formerly the Google Web Toolkit). GWT's mission is to radically improve the web experience for users by enabling developers to use existing Java tools to build no-compromise AJAX for any modern browser.
 * [Traceur](http://code.google.com/p/traceur-compiler/) - Traceur is a JavaScript.Next ➡ JavaScript compiler that allows you to use features from the future today.
 * [TypeScript](http://www.typescriptlang.org/) - TypeScript is a language for application-scale JavaScript development. TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. Any browser. Any host. Any OS. Open Source.
 * [CoffeeScript](http://coffeescript.org/) - CoffeeScript supports source maps as of version 1.6.
