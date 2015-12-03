@@ -30,6 +30,7 @@
 * [webpack](https://webpack.github.io/) - similar to browserify
 * [multi-stage-sourcemap](https://github.com/azu/multi-stage-sourcemap "azu/multi-stage-sourcemap") - helper module for multi-level source maps
 * [Gobble](https://github.com/gobblejs/gobble) - flexible build system for JS/CSS
+* [RollUp](http://rollupjs.org/) - Bundler for ES2015 modules
 
 ## Tools that consume source maps
 * Chrome DevTools
