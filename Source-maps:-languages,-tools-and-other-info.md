@@ -38,12 +38,14 @@
 * Edge DevTools (F12)
 * WebStorm
 * [SourceMap Validator](http://sourcemap-validator.herokuapp.com/)
-* [Sourcemap visualisation tool](http://sourcemapper.qfox.nl/)
-* [source-map-visualization](http://sokra.github.io/source-map-visualization/)
+* [Sourcemap visualisation tool (qfox)](http://sourcemapper.qfox.nl/)
+* [sokra/source-map-visualization](http://sokra.github.io/source-map-visualization/) & [visualization launcher}(https://github.com/lydell/source-map-visualize)
 * [node-sourcemap-support](https://github.com/evanw/node-source-map-support) - Adds source map support to node.js (for stack traces)
 
-## Libraries with source maps
-* [jQuery 1.9](http://code.jquery.com/jquery-1.9.0.min.js) if loaded through their CDN has a source map.
+## Spec & Standards
+* [sourcemap v3 spec](https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/preview#)
+* [source-map.github.io](http://source-map.github.io/)
+* [mozilla.dev.js-sourcemap mailing list](https://groups.google.com/forum/#!forum/mozilla.dev.js-sourcemap)
 
 ## Sites with source maps enabled
 * [font dragr](http://dev.fontdragr.com/) - Drag and drop font testing
