@@ -31,7 +31,7 @@
 * WebStorm
 * [SourceMap Validator](http://sourcemap-validator.herokuapp.com/)
 * [Sourcemap visualisation tool (qfox)](http://sourcemapper.qfox.nl/)
-* [sokra/source-map-visualization](http://sokra.github.io/source-map-visualization/) & [visualization launcher}(https://github.com/lydell/source-map-visualize)
+* [sokra/source-map-visualization](http://sokra.github.io/source-map-visualization/) & [visualization launcher](https://github.com/lydell/source-map-visualize)
 * [node-sourcemap-support](https://github.com/evanw/node-source-map-support) - Adds source map support to node.js (for stack traces)
 
 
