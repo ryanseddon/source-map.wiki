@@ -1,18 +1,10 @@
 [Source maps](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) are awesome so I put a wiki together to collect info about all the tools, sites, languages and articles that are talking about or using them. You can also discuss the spec itself on the [mailing list](http://fitzgeraldnick.com/weblog/47/).
 
-## Languages that compile to javascript and support source map generation
-* [JSX](https://github.com/jsx/JSX/) - a faster, safer, easier alternative to JavaScript 
-* [GWT](http://www.gwtproject.org/) - GWT (formerly the Google Web Toolkit). GWT's mission is to radically improve the web experience for users by enabling developers to use existing Java tools to build no-compromise AJAX for any modern browser.
-* [Traceur](http://code.google.com/p/traceur-compiler/) - Traceur is a JavaScript.Next ➡ JavaScript compiler that allows you to use features from the future today.
-* [TypeScript](http://www.typescriptlang.org/) - TypeScript is a language for application-scale JavaScript development. TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. Any browser. Any host. Any OS. Open Source.
-* [CoffeeScript](http://coffeescript.org/) - CoffeeScript supports source maps as of version 1.6.
-* [CoffeeScript Redux](https://github.com/michaelficarra/CoffeeScriptRedux) - The redux compiler does [create sourcemaps](http://ryanflorence.com/2012/coffeescript-source-maps/), is [not production ready](https://github.com/jashkenas/coffee-script/issues/558#issuecomment-9905021), but is progressing quickly.
-* [LiveScript](http://livescript.net/) - LiveScript supports source maps as of version 1.4.0
-* [Dart](http://dartlang.org/) - JavaScript alternative from Google
-* [Haxe](http://haxe.org/) / [HaxeJS](http://www.haxejs.org/) - The well known multiplateform open-source programming language. Compiling with the -debug flag will create a .map alongside the .js file
-* [Opal](http://opalrb.org) - a Ruby to JavaScript compiler
-* [Scala.js](https://github.com/lampepfl/scala-js) - a Scala to JavaScript compiler
-* [WebSharper](http://websharper.com) - WebSharper provides robust functional web abstractions and an F# to JavaScript compiler, and supports the [generation of source maps](http://websharper.com/blog-entry/4146) as of WebSharper 3 alpha.
+## Spec & Standards
+* [sourcemap v3 spec](https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/preview#)
+* [source-map.github.io](http://source-map.github.io/)
+* [mozilla.dev.js-sourcemap mailing list](https://groups.google.com/forum/#!forum/mozilla.dev.js-sourcemap)
+
 
 ### Tools that generate source maps
 * [Closure Compiler](https://developers.google.com/closure/compiler/) - The Closure Compiler is a tool for making JavaScript download and run faster.
@@ -42,10 +34,21 @@
 * [sokra/source-map-visualization](http://sokra.github.io/source-map-visualization/) & [visualization launcher}(https://github.com/lydell/source-map-visualize)
 * [node-sourcemap-support](https://github.com/evanw/node-source-map-support) - Adds source map support to node.js (for stack traces)
 
-## Spec & Standards
-* [sourcemap v3 spec](https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/preview#)
-* [source-map.github.io](http://source-map.github.io/)
-* [mozilla.dev.js-sourcemap mailing list](https://groups.google.com/forum/#!forum/mozilla.dev.js-sourcemap)
+
+## Languages that compile to javascript and support source map generation
+* [JSX](https://github.com/jsx/JSX/) - a faster, safer, easier alternative to JavaScript 
+* [GWT](http://www.gwtproject.org/) - GWT (formerly the Google Web Toolkit). GWT's mission is to radically improve the web experience for users by enabling developers to use existing Java tools to build no-compromise AJAX for any modern browser.
+* [Traceur](http://code.google.com/p/traceur-compiler/) - Traceur is a JavaScript.Next ➡ JavaScript compiler that allows you to use features from the future today.
+* [TypeScript](http://www.typescriptlang.org/) - TypeScript is a language for application-scale JavaScript development. TypeScript is a typed superset of JavaScript that compiles to plain JavaScript. Any browser. Any host. Any OS. Open Source.
+* [CoffeeScript](http://coffeescript.org/) - CoffeeScript supports source maps as of version 1.6.
+* [CoffeeScript Redux](https://github.com/michaelficarra/CoffeeScriptRedux) - The redux compiler does [create sourcemaps](http://ryanflorence.com/2012/coffeescript-source-maps/), is [not production ready](https://github.com/jashkenas/coffee-script/issues/558#issuecomment-9905021), but is progressing quickly.
+* [LiveScript](http://livescript.net/) - LiveScript supports source maps as of version 1.4.0
+* [Dart](http://dartlang.org/) - JavaScript alternative from Google
+* [Haxe](http://haxe.org/) / [HaxeJS](http://www.haxejs.org/) - The well known multiplateform open-source programming language. Compiling with the -debug flag will create a .map alongside the .js file
+* [Opal](http://opalrb.org) - a Ruby to JavaScript compiler
+* [Scala.js](https://github.com/lampepfl/scala-js) - a Scala to JavaScript compiler
+* [WebSharper](http://websharper.com) - WebSharper provides robust functional web abstractions and an F# to JavaScript compiler, and supports the [generation of source maps](http://websharper.com/blog-entry/4146) as of WebSharper 3 alpha.
+
 
 ## Sites with source maps enabled
 * [font dragr](http://dev.fontdragr.com/) - Drag and drop font testing
