@@ -48,7 +48,7 @@
 * [Opal](http://opalrb.org) - a Ruby to JavaScript compiler
 * [Scala.js](https://github.com/lampepfl/scala-js) - a Scala to JavaScript compiler
 * [WebSharper](http://websharper.com) - WebSharper provides robust functional web abstractions and an F# to JavaScript compiler, and supports the [generation of source maps](http://websharper.com/blog-entry/4146) as of WebSharper 3 alpha.
-* [Transcrypt](http://www.transcryp.org) - Compiles extensive subset of Python 3.5 to lean and mean Javascript, incl. multiple inheritance, operator overloading, keyword args and call memoization for speed. Mixes well with JS libs.
+* [Transcrypt](http://www.transcryp.org) - Compiles extensive subset of Python 3.5 to lean and mean Javascript, incl. multiple inheritance, seamless JS lib interop, operator overloading, keyword args and call memoization for speed
 
 
 ## Sites with source maps enabled
