@@ -1,5 +1,5 @@
 [Source maps](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) are awesome so I put a wiki together to collect info about all the tools, sites, languages and articles that are talking about or using them. You can also discuss the spec itself on the [mailing list](http://fitzgeraldnick.com/weblog/47/).
-
+t
 ## Spec & Standards
 * [sourcemap v3 spec](https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/preview#)
 * [source-map.github.io](http://source-map.github.io/)
@@ -48,7 +48,7 @@
 * [Opal](http://opalrb.org) - a Ruby to JavaScript compiler
 * [Scala.js](https://github.com/lampepfl/scala-js) - a Scala to JavaScript compiler
 * [WebSharper](http://websharper.com) - WebSharper provides robust functional web abstractions and an F# to JavaScript compiler, and supports the [generation of source maps](http://websharper.com/blog-entry/4146) as of WebSharper 3 alpha.
-* [Transcrypt](http://www.transcryp.org) - Compiles extensive subset of Python 3.5 to fast, readable Javascript, incl. multiple inheritance, seamless JS lib interop, operator overloading, keyword args and call memoization for speed
+* [Transcrypt](http://www.transcryp.org) - Compiles extensive subset of Python 3.5 to fast, readable Javascript, incl. multiple inheritance, seamless JS lib interop, operator overloading, keyword args and call memoization for speed. Open source.
 
 
 ## Sites with source maps enabled
