@@ -29,6 +29,7 @@ t
 * Firefox DevTools
 * Edge DevTools (F12)
 * WebStorm
+* [Sentry](https://github.com/getsentry/sentry) - error logging
 * [SourceMap Validator](http://sourcemap-validator.herokuapp.com/)
 * [Sourcemap visualisation tool (qfox)](http://sourcemapper.qfox.nl/)
 * [sokra/source-map-visualization](http://sokra.github.io/source-map-visualization/) & [visualization launcher](https://github.com/lydell/source-map-visualize)
