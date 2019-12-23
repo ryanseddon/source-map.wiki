@@ -1,5 +1,5 @@
 [Source maps](http://www.html5rocks.com/en/tutorials/developertools/sourcemaps/) are awesome so I put a wiki together to collect info about all the tools, sites, languages and articles that are talking about or using them. You can also discuss the spec itself on the [mailing list](http://fitzgeraldnick.com/weblog/47/).
-t
+
 ## Spec & Standards
 * [sourcemap v3 spec](https://docs.google.com/document/d/1U1RGAehQwRypUTovF1KRlpiOFze0b-_2gc6fAH0KY0k/preview#)
 * [source-map.github.io](http://source-map.github.io/)
