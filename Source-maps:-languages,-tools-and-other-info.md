@@ -54,7 +54,6 @@
 
 
 ## Sites with source maps enabled
-* [font dragr](http://dev.fontdragr.com/) - Drag and drop font testing
 * [HTML5Please](http://html5please.com/)
 
 ## Articles about source maps
