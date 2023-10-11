@@ -34,6 +34,7 @@
 * [Sourcemap visualisation tool (qfox)](http://sourcemapper.qfox.nl/)
 * [sokra/source-map-visualization](http://sokra.github.io/source-map-visualization/) & [visualization launcher](https://github.com/lydell/source-map-visualize)
 * [node-sourcemap-support](https://github.com/evanw/node-source-map-support) - Adds source map support to node.js (for stack traces)
+* [sourcemapper](https://github.com/denandz/sourcemapper) - Parses sourcemaps to recreate the original source tree based on the sourcemap file paths.
 
 
 ## Languages that compile to javascript and support source map generation
