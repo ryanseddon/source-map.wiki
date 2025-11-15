@@ -1,0 +1,1 @@
+https://colab.research.google.com/gist/blakelemoine/87f7b7ef1c5af27b2d874efd736cfb81/gemini-trial.ipynb#scrollTo=hLDltMH5Dneo
